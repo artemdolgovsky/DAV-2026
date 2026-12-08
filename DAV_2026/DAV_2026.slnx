@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../DAV-ASM/DAV-ASM.vcxproj" Id="a90028f5-5c37-4133-8252-f4b102e1a6da" />
+  <Project Path="../DAV-runtime/DAV-runtime.vcxproj" Id="00a20a36-b106-4a65-b06e-9a36b402b6f7" />
+  <Project Path="DAV_2026.vcxproj" Id="3e1e776d-48f2-4f60-b83b-84c0db86b06e" />
+</Solution>
